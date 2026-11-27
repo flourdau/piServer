@@ -1,11 +1,7 @@
-theme: jekyll-theme-hacker
-
 title: piServer
-description: Documentation et installation serveur Raspberry Pi (BULLE)
+description: Documentation et scripts d'installation Raspberry Pi
+remote_theme: just-the-docs/just-the-docs
+color_scheme: dark
 
-url: "https://flourdau.github.io"
-baseurl: "/piServer"
-
-github:
-  is_project_page: true
-  repository_url: https://github.com/flourdau/piServer
+plugins:
+  - jekyll-remote-theme
