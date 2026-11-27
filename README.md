@@ -2,7 +2,7 @@
 
 ```
 	created : 09/07/2025  
-	updated : 12/11/2026
+	updated : 28/11/2026
 
 	@flourdau
 ```
@@ -17,7 +17,7 @@ Bon doubles & triples clics!* ^^
 - 🛡️ [**Sécurisation OS & réseau** *(nftables, fail2ban, ssh)*](#%EF%B8%8F-sécurisation-os--réseau-)
 - 💾 [**HDD & Partage** *(ntfs-3g, samba, minidlna)*](#-hdd--partage-)
 - 🤖 [**Coeur IoT** *(nodejs, nodered)*](#-coeur-iot-)
-- 🌍 [**Stack Web** *(apache2, php, mariadb, symfony)*](#-stack-dev--web-)
+- 🌍 [**Stack Web** *(apache2, php, mariadb, symfony)*](#-stack-web-)
 
 ###	🔗 Liens : 
 - [Raspberry Pi](https://www.raspberrypi.com)  
@@ -425,7 +425,7 @@ sudo systemctl enable --now nodered.service
 ---
 
 
-##	🌍 STACK DEV & WEB :
+##	🌍 STACK WEB :
 
 ###		1. Git
 
