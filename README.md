@@ -12,12 +12,12 @@ Je centralise & partage [mes notes ici](https://flourdau.github.io/piServer/)!
 Bon doubles & triples clics!* ^^
 
 ##	SOMMAIRE :
-- 📋 **Préparation**
-- 🔧 **Configurations**
-- 🛡️ **Sécurisation OS & réseau** *(nftables, fail2ban, ssh)*
-- 💾 **HDD & Partage** *(ntfs-3g, samba, minidlna)*
-- 🤖 **Coeur IoT** *(nodejs, nodered)*
-- 🌍 **Stack Web** *(apache2, php, mariadb, symfony)*
+- 📋 [**Préparation**](#-préparation-)
+- 🔧 [**Configurations**](#-configurations-)
+- 🛡️ [**Sécurisation OS & réseau** *(nftables, fail2ban, ssh)*](#%EF%B8%8F-sécurisation-os--réseau-)
+- 💾 [**HDD & Partage** *(ntfs-3g, samba, minidlna)*](#-hdd--partage-)
+- 🤖 [**Coeur IoT** *(nodejs, nodered)*](#-coeur-iot-)
+- 🌍 [**Stack Web** *(apache2, php, mariadb, symfony)*](#-stack-dev--web-)
 
 ###	🔗 Liens : 
 - [Raspberry Pi](https://www.raspberrypi.com)  
